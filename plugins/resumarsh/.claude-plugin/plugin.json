@@ -14,5 +14,6 @@
     "mcp",
     "evidence"
   ],
-  "privacyPolicyUrl": "https://resumarsh.com/privacy"
+  "privacyPolicyUrl": "https://resumarsh.com/privacy",
+  "license": "MIT"
 }
