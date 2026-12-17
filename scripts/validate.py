@@ -36,6 +36,7 @@ def frontmatter(path: pathlib.Path) -> dict[str, str]:
 
 
 market = load(ROOT / ".claude-plugin/marketplace.json") or {}
+load(ROOT / ".agents/plugins/marketplace.json")
 for key in ("name", "owner", "plugins"):
     if key not in market:
         errors.append(f"marketplace.json: missing {key}")
@@ -52,6 +53,11 @@ for entry in market.get("plugins", []):
         errors.append(f"{src}: plugin.json name {manifest.get('name')!r} != marketplace entry {entry.get('name')!r}")
     if entry.get("version") and manifest.get("version") != entry.get("version"):
         errors.append(f"{src}: version differs between marketplace.json and plugin.json")
+    codex = pdir / ".codex-plugin/plugin.json"
+    if codex.exists():
+        cm = load(codex) or {}
+        if cm.get("name") != manifest.get("name") or cm.get("version") != manifest.get("version"):
+            errors.append(f"{src}: Codex and Claude manifests disagree on name or version")
     mcp = pdir / ".mcp.json"
     if mcp.exists():
         servers = (load(mcp) or {}).get("mcpServers", {})

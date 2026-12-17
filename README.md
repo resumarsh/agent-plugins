@@ -48,7 +48,7 @@ given to any agent as instructions (see [`AGENTS.md`](AGENTS.md)).
 |---|---|
 | Cursor | Copy [`clients/cursor/mcp.json`](clients/cursor/mcp.json) to `.cursor/mcp.json` (project) or `~/.cursor/mcp.json` (global) |
 | VS Code | Copy [`clients/vscode/mcp.json`](clients/vscode/mcp.json) to `.vscode/mcp.json` |
-| Codex CLI | Append [`clients/codex/config.toml`](clients/codex/config.toml) to `~/.codex/config.toml`; check your Codex version supports remote MCP servers with OAuth |
+| Codex | Plugin (skills + MCP): clone this repository, `codex plugin marketplace add /path/to/agent-plugins`, then `codex plugin add resumarsh@resumarsh`. MCP only: append [`clients/codex/config.toml`](clients/codex/config.toml) to `~/.codex/config.toml`. |
 | ChatGPT | See [`clients/chatgpt/README.md`](clients/chatgpt/README.md) |
 | Claude web and desktop | Settings ▸ Connectors ▸ Add custom connector ▸ `https://resumarsh.com/api/mcp` |
 

@@ -9,6 +9,10 @@ loads: plugin manifests, skills (Markdown instructions) and MCP client configs.
 - `.claude-plugin/marketplace.json` — the Claude Code marketplace (`resumarsh`).
 - `plugins/resumarsh/` — the one plugin: `.claude-plugin/plugin.json`, `.mcp.json`
   (the remote MCP server, OAuth, no headers) and `skills/<name>/SKILL.md`.
+- `plugins/resumarsh/.codex-plugin/plugin.json` and `.agents/plugins/marketplace.json` —
+  the same plugin for Codex (shared skills and `.mcp.json`).
+- `plugins/resumarsh/.claude-plugin/icon.png` — the square app icon from
+  `frontend/public/brand/icon-512.png` in the server repository; replace it from there.
 - `clients/` — the same MCP endpoint for Cursor, VS Code, Codex and ChatGPT.
 - `AGENTS.md` — the entry point for agents that do not load Claude Code plugins.
 - `scripts/validate.py` — structural checks CI runs; `claude plugin validate .` too.
@@ -25,7 +29,7 @@ loads: plugin manifests, skills (Markdown instructions) and MCP client configs.
 - **Skills never seal, attest, publish or delete on their own.** They draft, ask,
   and write approved drafts. Keep that line in every skill that writes.
 - **The plugin `name` in `marketplace.json` must equal the one in `plugin.json`**,
-  or install by name fails.
+  or install by name fails. The Codex manifest uses the same name and version.
 - Bump `version` in both manifests together for any change users should pick up.
 - Comments and skill text carry the *why*: `⛔` marks a rule that must not be
   reversed, `⚠` a trap someone already fell into.

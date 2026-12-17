@@ -1,0 +1,25 @@
+{
+  "name": "resumarsh",
+  "version": "0.1.0",
+  "description": "Edit your resumarsh résumé and projects, investigate your repositories into a cited evidence ledger, and draft evidence-backed claims.",
+  "author": { "name": "resumarsh", "url": "https://resumarsh.com" },
+  "homepage": "https://resumarsh.com/mcp",
+  "repository": "https://github.com/resumarsh/agent-plugins",
+  "keywords": ["resume", "claims", "mcp", "evidence"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "resumarsh",
+    "shortDescription": "Edit your résumé and draft evidence-backed claims.",
+    "longDescription": "Connect your resumarsh account to edit your résumé and projects, investigate a repository into a cited evidence ledger of your work, and draft claims, a project page and bullets you review before anything is written.",
+    "developerName": "resumarsh",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://resumarsh.com/mcp",
+    "defaultPrompt": [
+      "Show me my resumarsh résumé.",
+      "Investigate this repository and list what I built in it, with sources.",
+      "Draft claims and a project page from that evidence."
+    ]
+  }
+}
