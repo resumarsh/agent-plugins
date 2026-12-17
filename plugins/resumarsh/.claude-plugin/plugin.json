@@ -1,0 +1,18 @@
+{
+  "name": "resumarsh",
+  "version": "0.1.0",
+  "description": "Edit your resumarsh résumé and projects, investigate your repositories into a cited evidence ledger, and draft evidence-backed claims, projects and bullets.",
+  "author": {
+    "name": "resumarsh",
+    "url": "https://resumarsh.com"
+  },
+  "homepage": "https://resumarsh.com/mcp",
+  "repository": "https://github.com/resumarsh/agent-plugins",
+  "keywords": [
+    "resume",
+    "claims",
+    "mcp",
+    "evidence"
+  ],
+  "privacyPolicyUrl": "https://resumarsh.com/privacy"
+}

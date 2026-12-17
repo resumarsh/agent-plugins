@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "resumarsh": {
+      "type": "http",
+      "url": "https://resumarsh.com/api/mcp"
+    }
+  }
+}

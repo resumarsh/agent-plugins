@@ -1,0 +1,3 @@
+# Append to ~/.codex/config.toml, then run `codex mcp login resumarsh`.
+[mcp_servers.resumarsh]
+url = "https://resumarsh.com/api/mcp"

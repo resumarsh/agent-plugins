@@ -1,0 +1,15 @@
+{
+  "name": "resumarsh",
+  "description": "resumarsh plugins for Claude Code: edit your résumé and projects, investigate your repositories, and draft evidence-backed claims.",
+  "owner": { "name": "resumarsh", "url": "https://resumarsh.com" },
+  "plugins": [
+    {
+      "name": "resumarsh",
+      "source": "./plugins/resumarsh",
+      "description": "Connects the resumarsh MCP server and adds skills to edit your résumé, investigate a repository into a cited evidence ledger, and draft claims, projects and bullets from it.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": ["resume", "claims", "mcp", "github", "evidence"]
+    }
+  ]
+}
